@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<rect width="1600" height="1000" fill="white"/>
+<g fill="none" stroke="#153550" stroke-width="3">
+<rect x="35" y="160" width="385" height="430"/><path d="M35 210H420 M35 275H420"/>
+<rect x="615" y="40" width="400" height="300"/><path d="M615 90H1015 M615 170H1015"/>
+<rect x="1150" y="160" width="400" height="300"/><path d="M1150 210H1550 M1150 290H1550"/>
+<rect x="535" y="665" width="350" height="140"/><path d="M535 715H885"/>
+<rect x="975" y="665" width="350" height="140"/><path d="M975 715H1325"/>
+<path d="M420 325l16 -10 16 10 -16 10z M452 325H615"/>
+<path d="M420 575l16 -10 16 10 -16 10z M452 575H1100V460H1150"/>
+<path d="M1015 220H1150"/>
+<path d="M710 665V600H1350V485 M1340 500 L1350 485 L1360 500 Z M1350 485V460"/>
+<path d="M1150 665V600"/>
+</g>
+<g fill="#153550" font-family="Arial,sans-serif" font-size="23">
+<text x="55" y="195" font-weight="bold">Library</text>
+<text x="55" y="238">+ books: list of Book</text><text x="55" y="265">+ members: list of Member</text>
+<text x="55" y="306">+ find_book(book_id)</text><text x="55" y="338">+ find_member(member_id)</text><text x="55" y="370">+ add_book(id, title, author)</text><text x="55" y="402">+ view_books()</text><text x="55" y="434">+ search_books(title, author=None)</text><text x="55" y="466">+ register_member(...)</text><text x="55" y="498">+ borrow_book(...)</text><text x="55" y="530">+ return_book(...)</text><text x="55" y="562">+ view_borrowed_books()</text>
+<text x="635" y="75" font-weight="bold">Book</text><text x="635" y="120">+ book_id, title, author</text><text x="635" y="153">- __is_borrowed: bool</text><text x="635" y="205">+ __init__(id, title, author)</text><text x="635" y="240">+ is_available()</text><text x="635" y="275">+ set_borrowed(is_borrowed)</text>
+<text x="1170" y="195" font-weight="bold">Member «abstract»</text><text x="1170" y="240">+ member_id, name</text><text x="1170" y="273">+ borrowed_books: list of Book</text><text x="1170" y="325">+ __init__(id, name)</text><text x="1170" y="360">+ get_borrow_limit() «abstract»</text>
+<text x="555" y="700" font-weight="bold">StudentMember</text><text x="555" y="750">+ __init__(id, name)</text><text x="555" y="783">+ get_borrow_limit(): 2</text>
+<text x="995" y="700" font-weight="bold">StaffMember</text><text x="995" y="750">+ __init__(id, name)</text><text x="995" y="783">+ get_borrow_limit(): 3</text>
+<text x="1025" y="205" font-size="19">borrows</text><text x="1040" y="245" font-size="18">0..*        0..1</text>
+<text x="60" y="900" font-size="21">Open diamond = aggregation  |  Hollow triangle = inheritance  |  - = private attribute</text>
+<text x="60" y="935" font-size="21">Library holds references to books and members. A member's list references borrowed books.</text>
+</g></svg>
